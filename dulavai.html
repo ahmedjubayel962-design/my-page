@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Dulavai</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Audio Player (Hidden) -->
+    <audio id="mysong" loop>
+        <source src="song.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Page 1: Initial Button -->
+    <div class="container" id="page1">
+        <div class="box">
+            <h1>✨ I have something for you... ✨</h1>
+            <button onclick="startCelebration()">Click Here ❤️</button>
+        </div>
+    </div>
+
+    <!-- Page 2: Fireworks & Wishes -->
+    <div class="container hidden" id="page2">
+        <canvas id="canvas"></canvas>
+        <div class="message-box">
+            <h1 class="glow">Happy Birthday</h1>
+            <h2 class="sub-glow">Dulavai 👑</h2>
+            <p>May your day be filled with magic and joy!</p>
+            <button class="next-btn" onclick="goToCake()">Let's Cut the Cake 🎂</button>
+        </div>
+    </div>
+
+    <!-- Page 3: Cake Cutting -->
+    <div class="container hidden" id="page3">
+        <h1 class="cake-title">Make a Wish! 🕯️</h1>
+        <div class="cake-container" onclick="blowCandle()">
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer layer-bottom"></div>
+                <div class="layer layer-middle"></div>
+                <div class="layer layer-top"></div>
+                <div class="icing"></div>
+                <div class="drip drip1"></div>
+                <div class="drip drip2"></div>
+                <div class="drip drip3"></div>
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+            </div>
+        </div>
+        <p id="cake-msg">Click on the candle to blow it!</p>
+        
+        <div class="card hidden" id="birthdayCard">
+            <h3>Dear Dulavai,</h3>
+            <p>Wish you a very happy birthday! Stay happy and keep smiling always.</p>
+            <p class="love">From: Jubayel ahmod</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

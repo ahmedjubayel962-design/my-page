@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Page 1 Styles */
+.box {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: popIn 1s ease;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    color: #d63384;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    background: #ff4757;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #e84118;
+}
+
+/* Page 2: Fireworks Background */
+#page2 {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.message-box {
+    z-index: 10;
+    color: white;
+    text-shadow: 0 0 10px #ff007f;
+}
+
+.glow {
+    font-size: 5rem;
+    animation: glowText 2s infinite alternate;
+}
+
+.sub-glow {
+    font-size: 3rem;
+    color: #ffd700;
+}
+
+.next-btn {
+    margin-top: 30px;
+    background: white;
+    color: #d63384;
+    font-weight: bold;
+}
+
+/* Page 3: Cake */
+#page3 {
+    flex-direction: column;
+    background: #ffe0e6;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cake-container {
+    margin: 50px 0;
+    cursor: pointer;
+    position: relative;
+}
+
+.cake {
+    position: relative;
+    width: 250px;
+    height: 200px;
+}
+
+.layer {
+    position: absolute;
+    background: #ff99c8;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    left: 0;
+}
+
+.layer-bottom { bottom: 0; background: #d0bdf4; }
+.layer-middle { bottom: 50px; background: #8458B3; }
+.layer-top { bottom: 100px; background: #a28089; }
+
+.icing {
+    position: absolute;
+    background: #fff;
+    width: 100%;
+    height: 20px;
+    top: 80px;
+    border-radius: 20px 20px 0 0;
+    z-index: 2;
+}
+
+.candle {
+    position: absolute;
+    background: repeating-linear-gradient(45deg, #fff, #fff 5px, #ff0000 5px, #ff0000 10px);
+    width: 20px;
+    height: 60px;
+    bottom: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.flame {
+    position: absolute;
+    background: orange;
+    width: 15px;
+    height: 30px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: flicker 1s infinite;
+    box-shadow: 0 0 10px orange, 0 0 20px yellow;
+}
+
+.hidden-flame {
+    display: none;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    max-width: 400px;
+    animation: slideUp 1s ease;
+    color: #333;
+}
+
+.love {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+/* Keyframes */
+@keyframes flicker {
+    0% { transform: translateX(-50%) scale(1); opacity: 1; }
+    50% { transform: translateX(-50%) scale(1.1); opacity: 0.9; }
+    100% { transform: translateX(-50%) scale(1); opacity: 1; }
+}
+
+@keyframes glowText {
+    from { text-shadow: 0 0 10px #fff, 0 0 20px #ff00de, 0 0 30px #ff00de; }
+    to { text-shadow: 0 0 20px #fff, 0 0 30px #ff00de, 0 0 40px #ff00de; }
+}
+
+@keyframes popIn {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
